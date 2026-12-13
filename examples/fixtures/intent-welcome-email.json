@@ -1,0 +1,9 @@
+{
+  "action": "send_email",
+  "template": "welcome-v2",
+  "to": "user-123@example.com",
+  "subject": "Welcome aboard",
+  "body": "Hi! Your workspace is ready.",
+  "request_id": "req-1001",
+  "client_ts": "2026-12-14T09:00:00Z"
+}
