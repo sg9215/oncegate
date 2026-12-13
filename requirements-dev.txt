@@ -1,0 +1,2 @@
+# Dev-only dependencies. oncegate itself has zero runtime dependencies.
+pytest==8.3.4
