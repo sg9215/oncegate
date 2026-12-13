@@ -27,6 +27,6 @@ jobs:
       - name: "Run test suite (offline, no network, no accounts)"
         run: python -m pytest tests/ -q
       - name: Engine self-check
-        run: python oncegate.py selfcheck --db /tmp/og-selfcheck.db
+        run: python oncegate.py --db /tmp/og-selfcheck.db selfcheck
       - name: Demo pipeline smoke test
         run: bash examples/demo.sh
